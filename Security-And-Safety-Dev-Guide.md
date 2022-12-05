@@ -152,7 +152,8 @@ The first step is to authenticate to AWS and obtain the first IAM identity in th
 * Other services inside AWS, like a [CodePipeline](https://docs.aws.amazon.com/cdk/v2/guide/cdk_pipeline.html),
   will have an IAM Execution Role associated with them already.
 
-[Image: Image.jpg]
+![cdk-roles](https://user-images.githubusercontent.com/43035978/205697462-465685b6-e08c-4989-a2fb-1a6c0bfca703.png)
+
 
 ##### **CloudFormation Deployment**
 
@@ -276,7 +277,8 @@ local credentials need to have a superset of the permissions that the bootstrap 
 using the `CliCredentialsStackSynthesizer` it is still possible to use a separate CloudFormation
 execution role by specifying the role in the `--role-arn` CLI argument.
 
-[Image: Image.jpg]
+![cdk-roles-2](https://user-images.githubusercontent.com/43035978/205697581-d9065ca9-70b2-4858-8c8e-d94124c1587f.png)
+
 
 A couple of notes about using the `CliCredentialsStackSynthesizer` or the `LegacyStackSynthesizer`:
 
