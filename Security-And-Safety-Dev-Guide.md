@@ -1,5 +1,6 @@
 # CDK Security and Safety Dev Guide
 
+> This page is a candidate for addition to the [CDK Developer Guide](https://docs.aws.amazon.com/cdk/v2/guide/home.html), but it is being posted here as a preview to collect feedback before we move it there.
 
 ## Introduction
 
