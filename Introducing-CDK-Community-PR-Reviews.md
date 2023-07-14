@@ -26,19 +26,20 @@ will be on the lookout there as well for possible reviews.
 
 ## Trusted CDK Reviewers
 
-| Github      | cdk.dev          | Specialization |
-| ----------- | ---------------- | -------------- |
-| pahud       | Pahud Hsieh      |                |
-| hoegertn    | Thorsten Höger   |                |
-| robertd     | Robert Djurasaj  |                |
-| watany-dev  | yohei watanabe   |                |
-| jumic       | Julian Michel    |                |
-| daschaa     | Joshua Weber     |                |
-| yamatatsu   | yamatatsu        |                |
-| lpizzinidev | Luca Pizzini     |                |
-| iRoachie    | Kyle Roach       |                |
-| kylelaker   | Kyle Laker       |                |
-| WinterYukky | WinterYukky      |                |
-| tmokmss     | tmokmss          |                |
-| humanzz     | Ahmed Kamel      |                |
+| Github      | cdk.dev             | Specialization |
+| ----------- | ------------------- | -------------- |
+| pahud       | Pahud Hsieh         |                |
+| jogold      | Jonathan Goldwasser |                |
+| hoegertn    | Thorsten Höger      |                |
+| robertd     | Robert Djurasaj     |                |
+| watany-dev  | yohei watanabe      |                |
+| jumic       | Julian Michel       |                |
+| daschaa     | Joshua Weber        |                |
+| yamatatsu   | yamatatsu           |                |
+| lpizzinidev | Luca Pizzini        |                |
+| iRoachie    | Kyle Roach          |                |
+| kylelaker   | Kyle Laker          |                |
+| WinterYukky | WinterYukky         |                |
+| tmokmss     | tmokmss             |                |
+| humanzz     | Ahmed Kamel         |                |
 
