@@ -26,6 +26,7 @@ will be on the lookout there as well for possible reviews.
 
 ## Trusted CDK Reviewers
 
+<!--section-->
 | Github      | cdk.dev             | Specialization |
 | ----------- | ------------------- | -------------- |
 | pahud       | Pahud Hsieh         |                |
@@ -42,4 +43,4 @@ will be on the lookout there as well for possible reviews.
 | WinterYukky | WinterYukky         |                |
 | tmokmss     | tmokmss             |                |
 | humanzz     | Ahmed Kamel         |                |
-
+<!--section-->
