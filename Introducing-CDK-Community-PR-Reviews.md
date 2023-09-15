@@ -7,7 +7,7 @@ The CDK Team is introducing Community PR Reviews to improve the contributor expe
 We review Pull Requests in the following order:
 - p1 PRs with passing checks (denoted by `pr/needs-maintainer-review`)
 - p2 PRs that are community reviewed (also gets `pr/needs-maintainer-review`)
-- p1 PRs with failing automation to see if we can unblock you 
+- p1 PRs with a failing automated review to see if we can unblock you 
 - p2 PRs with passing checks (denoted by `pr/needs-community-review`)
 
 Essentially, getting a community review lets you jump the line slightly. The CDK Maintainers
