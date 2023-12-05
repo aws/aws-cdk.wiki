@@ -66,7 +66,7 @@ If the list of permissions is incomplete, human intervention is inevitable:
 As you can see, allow listing permissions for infrastructure deployments is a tricky process and we
 do not recommend using this strategy.
 
-### Deny listing
+### Guard rails and preventing bypass 
 
 An alternative approach taken by many companies is to put guard rails, compliance rules, auditing, and
 monitoring in place using systems such as AWS Config, AWS CloudTrail, AWS Security Hub, AWS CloudFormation
