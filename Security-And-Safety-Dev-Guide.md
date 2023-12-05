@@ -26,9 +26,9 @@ cases without impacting developer productivity. It will cover the following topi
 
 There are generally two strategies for coming up with a set of developer permissions:
 
-* Figuring out what IAM permissions are required a priori and only allowing those (allow listing)
+* Figuring out what IAM permissions are required a priori and only allowing those (selective allow listing)
 * Putting guard rails and compliance checks in place and allowing everything else that does not
-  interfere with the guard rails (deny listing)
+  interfere with the guard rails (guard rails and preventing bypass)
 
 Finally, there’s a choice to make on whether or not to allow CDK deployments to create new Roles or not.
 
@@ -36,7 +36,7 @@ This section is written with the understanding that limiting permissions by itse
 a goal, but a means to an end: preventing accidental or purposeful interruption of service, data
 loss, data leaks, or large bills. 
 
-### Allow listing
+### Selective allow listing
 
 In general, it’s preferred to extend the smallest set of permissions that suffices for the task at
 hand, and no more. CDK is no different, except that it comes with two complications:
