@@ -219,7 +219,7 @@ Bootstrapped roles, add a policy with the following policy statement to the iden
     "Action": "sts:AssumeRole",
     "Resource": "*",
     "Condition": {
-      "ForAnyValue:StringEquals": {
+      "StringEquals": {
         "iam:ResourceTag/aws-cdk:bootstrap-role": [
           "image-publishing",
           "file-publishing",
