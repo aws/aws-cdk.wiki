@@ -45,4 +45,5 @@ will be on the lookout there as well for possible reviews.
 | humanzz     | Ahmed Kamel         |                |
 | msambol     | Michael Sambol      |                |
 | go-to-k     | k.goto              |                |
+| nmussy      | nmussy              |                |
 <!--section-->
