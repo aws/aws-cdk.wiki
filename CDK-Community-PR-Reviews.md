@@ -46,4 +46,6 @@ will be on the lookout there as well for possible reviews.
 | msambol     | Michael Sambol      |                |
 | go-to-k     | k.goto              |                |
 | nmussy      | nmussy              |                |
+| badmintoncryer | Kazuho Cryer-Shinozuka |          | 
+| mazyu36     | mazyu36             |                | 
 <!--section-->
