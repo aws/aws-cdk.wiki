@@ -39,7 +39,7 @@ will be on the lookout there as well for possible reviews.
 | yamatatsu   | yamatatsu           |                |
 | lpizzinidev | Luca Pizzini        |                |
 | iRoachie    | Kyle Roach          |                |
-| kylelaker   | Kyle Laker          |                |
+| laurelmay   | Laurel May          |                |
 | WinterYukky | WinterYukky         |                |
 | tmokmss     | tmokmss             |                |
 | humanzz     | Ahmed Kamel         |                |
