@@ -24,6 +24,36 @@ for that label and find these PRs organically. If you feel like your PR needs an
 bump, consider posting it on the #contributing channel in cdk.dev. Community members
 will be on the lookout there as well for possible reviews.
 
+## PR Review Checklist
+
+A guide for reviewers when evaluating CDK PRs. It is not a strict checklist but a living document that may evolve. There will be exceptions and specific cases not covered here.
+
+### 1. Titles + Description
+
+- PR titles should follow conventional commits, using "feat" or "fix" if we want the change to appear in the CHANGELOG.
+  - Contributors should avoid using "chore" or "refactor."
+- The PR description must clearly explain the change being made, the rationale for it, and any design decisions taken.
+- Avoid including permalinks in the description, as they can corrupt the CHANGELOG. Instead, place them in a comment.
+- In alpha modules, highlight any breaking changes by using the `BREAKING CHANGE:` text in the PR description.
+
+### 2. User-Visible Changes
+
+PR reviewers should always consider the perspective of the end-user writing CDK code. Key user-visible changes to evaluate, in decreasing order of priority, include:
+
+- **Public API Surface**
+- **Property Names and Function Names**
+- **Error Messages**
+  - Do the error messages make sense and assist users in debugging their code?
+- **Doc Strings**
+- **README Content**
+  - Ensure the README is user-focused, coherently describing use cases and integrating well with surrounding sections, rather than merely satisfying the linter.
+
+#### Additional Factors to Consider:
+
+- Do the defaults make sense?
+- Does the public API expose as little as possible?
+- Are there backward compatibility considerations or feature flags in place?
+
 ## Trusted CDK Reviewers
 
 <!--section-->
