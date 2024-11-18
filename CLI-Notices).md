@@ -1,1 +1,1 @@
-[See the Wiki page about CDK Notices here](https://github.com/aws/aws-cdk/wiki/CLI-Notices)
+# [Click here for the Wiki page about CDK Notices](https://github.com/aws/aws-cdk/wiki/CLI-Notices)
