@@ -17,6 +17,8 @@ NOTICES
 If you don’t want to see a notice anymore, use "cdk acknowledge ". For example, "cdk acknowledge 12345".
 ```
 
+**This is not an error message!**
+
 We call these messages "notices". They are a mechanism for the CDK team to push information to you, without having to send you an email for every AWS account you use. Plus, the email we would have sent might not reach the right person.
 
 We put out a notice whenever we think the message is so important that everyone who might be affected needs to see it.
