@@ -59,7 +59,6 @@ PR reviewers should always consider the perspective of the end-user writing CDK 
 <!--section-->
 | Github      | cdk.dev             | Specialization |
 | ----------- | ------------------- | -------------- |
-| pahud       | Pahud Hsieh         |                |
 | jogold      | Jonathan Goldwasser |                |
 | hoegertn    | Thorsten Höger      |                |
 | robertd     | Robert Djurasaj     |                |
